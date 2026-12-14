@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @joejoejoejoelee
-- 👀 I’m interested in machine vision technology and now i am a machine vision engineer 
+- 👀 I’m interested in C/C++ Linux and RTOS
 - 🌱 I’m currently learning how to use git and C++
-- 💞️ I’m looking to collaborate on machine vision technology with you
-- 📫 Better reach lixiaodong@txtech.vip
+- 📫 Better reach 1601909141@qq.com
 
 <!---
 joejoejoejoelee/joejoejoejoelee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
